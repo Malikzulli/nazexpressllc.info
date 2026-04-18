@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Naz Express LLC</title>
+    <link rel="stylesheet" href="style.css" />
+    
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="nazexpressllc-logo.png" type="image/png">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* SERVICE SECTIONS */
+.service-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.service-section.alt {
+    background-color: #ffffff;
+}
+
+.service-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.service-text h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.service-text p {
+    font-size: 16px;
+    color: #000000;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.service-text ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.service-text ul li {
+    font-size: 15px;
+    color: #000000;
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.service-text ul li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #000000;
+    font-weight: bold;
+}
+
+.service-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-call {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-call:hover {
+    background-color: #333333;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .service-row {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .service-text h2 {
+        font-size: 24px;
+    }
+
+    .service-section {
+        padding: 40px 0;
+    }
+}
+
+
+
+
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container nav">
+        <div class="logo">
+            <span style="font-weight: 900;">Naz Express LLC</span>
+        </div>
+
+        <button class="menu-toggle" aria-label="Open menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav-menu" aria-label="Primary navigation">
+            <button class="menu-close" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Home</a>
+            <a href="services.html">Service</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="tel:9295298734" class="phone-btn">9295298734</a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Naz Express LLC Services</h1>
+          <br>
+            <a href="tel:9295298734" class="cta" style="text-decoration: none !important;">📞 Call Us!</a>
+
+         
+        </div>
+
+        <div class="hero-img">
+            <img src="mechanic.png" alt="worker">
+        </div>
+    </div>
+    <div class="shape"></div>
+</section>
+
+<section class="welcome" id="about">
+    <div class="container welcome-content">
+        <div class="welcome-img">
+            <img src="naz-info.png" alt="team meeting">
+        </div>
+
+        <div class="welcome-text">
+            <h4>Welcome to</h4>
+            <h1>Naz Express LLC</h1>
+            <p>The innovation integrator with a wide foundation in low voltage cabling, surveillance cameras, communication, remote, fire and security alarms. As a believed accomplice to our clients, we have a demonstrated history of trustworthiness.</p>
+            <a href="tel:9295298734" class="call-btn">📞 Call Us!</a>
+        </div>
+    </div>
+</section>
+
+<section class="assistance">
+    <div class="container assistance-content">
+        <div class="assistance-img">
+            <img src="satellite-tv-installation-technician.png" alt="technician working">
+        </div>
+
+        <div class="assistance-text">
+            <h2>Choose The Best Assistance</h2>
+            <p>All you might want to do is dial and associate your call to one of the authorities to start. In view of the question, our arrangements official will check which experts are reasonable.</p>
+            <p>When the issue is recognized, our arrangement supervisor will assist you with looking at the other options and assist you with picking the best arrangement.</p>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- SERVICE SECTION 1: Low Voltage Cabling -->
+<section class="service-section">
+    <div class="container service-row">
+        <div class="service-text">
+            <h2>Low Voltage Cabling Solutions</h2>
+            <p>Professional installation and maintenance of low voltage cabling systems for residential and commercial properties. Our experts ensure optimal performance and reliability.</p>
+            <ul>
+                <li>Structured cabling installation</li>
+                <li>Network cable setup</li>
+                <li>Cable testing and certification</li>
+            </ul>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+        <div class="service-img">
+            <img src="electrician-inspecting-lan-network-cable-connection.png" alt="Low voltage cabling">
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE SECTION 2: Surveillance Cameras -->
+<section class="service-section alt">
+    <div class="container service-row">
+        <div class="service-img">
+            <img src="cctv-camera-security.png" alt="Surveillance cameras">
+        </div>
+        <div class="service-text">
+            <h2>Surveillance Camera Installation</h2>
+            <p>Comprehensive CCTV system design and installation for enhanced security monitoring. We provide high-definition solutions tailored to your property needs.</p>
+            <ul>
+                <li>HD camera installation</li>
+                <li>DVR/NVR setup</li>
+                <li>Remote monitoring configuration</li>
+            </ul>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE SECTION 3: Fire Alarm Systems -->
+<section class="service-section">
+    <div class="container service-row">
+        <div class="service-text">
+            <h2>Fire Alarm Systems</h2>
+            <p>State-of-the-art fire detection and alarm systems to protect your property and occupants. Full compliance with safety codes and regulations.</p>
+            <ul>
+                <li>Fire detector installation</li>
+                <li>Alarm system integration</li>
+                <li>Regular maintenance and testing</li>
+            </ul>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+        <div class="service-img">
+            <img src="fire-alarm-bell.png" alt="Fire alarm system">
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE SECTION 4: Communication Systems -->
+<section class="service-section alt">
+    <div class="container service-row">
+        <div class="service-img">
+            <img src="satellite-dish-antenna-tower-communication-equipment-technology-system.png" alt="Communication systems">
+        </div>
+        <div class="service-text">
+            <h2>Communication Systems</h2>
+            <p>Advanced communication infrastructure solutions including intercom systems and door entry systems for seamless connectivity.</p>
+            <ul>
+                <li>Intercom installation</li>
+                <li>Door entry systems</li>
+                <li>Paging system setup</li>
+            </ul>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE SECTION 5: Remote Access Solutions -->
+<section class="service-section">
+    <div class="container service-row">
+        <div class="service-text">
+            <h2>Remote Access & Monitoring</h2>
+            <p>Complete remote access solutions allowing you to monitor and control your systems from anywhere using mobile devices or computers.</p>
+            <ul>
+                <li>Mobile app configuration</li>
+                <li>Cloud storage setup</li>
+                <li>Real-time alerts and notifications</li>
+            </ul>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+        <div class="service-img">
+            <img src="air-conditioner-with-remote-control.png" alt="Remote monitoring">
+        </div>
+    </div>
+</section>
+<!-- SERVICE SECTION 6: Security Alarms -->
+<section class="service-section alt">
+    <div class="container service-row">
+        <div class="service-img">
+            <img src="security-alarm-system.png" alt="Security alarm">
+        </div>
+        <div class="service-text">
+            <h2>Security Alarm Systems</h2>
+            <p>Integrated security alarm solutions providing 24/7 protection for your property. Professional monitoring and rapid response to threats.</p>
+            <ul>
+                <li>Alarm system installation</li>
+                <li>24/7 monitoring service</li>
+                <li>Emergency response integration</li>
+            </ul>
+            <a href="tel:9295298734" class="btn-call">📞 Call Us!</a>
+        </div>
+    </div>
+</section>
+
+<section class="services">
+        <small>SERVICES</small>
+        <h2>What We Do</h2>
+        <p>We provide the best technical service at your door step with minimum rates and 24/7 customer service</p>
+
+         <div class="cards">
+                <div class="card">
+                        <h3>Technician for Dish/TV</h3>
+                        <img src="satellite-tv-installation-technician-worker-dish-guy-technician.png" alt="TV technician">
+                        <ul>
+                                <li>Installing & repairing residential cable.</li>
+                                <li>Testing newly installed according to company</li>
+                        </ul>
+                </div>
+
+                <div class="card">
+                        <h3>Technician For Internet Installation</h3>
+                        <img src="technician-installing-an-internet-connection-install.png" alt="Internet technician">
+                        <ul>
+                                <li>Installing or configuring computer hardware such as routers or printers.</li>
+                                <li>Modem repairing & installation</li>
+                        </ul>
+                </div>
+
+                <div class="card">
+                        <h3>Technician For Home Theater</h3>
+                        <img src="air-conditioner-with-remote-control.png" alt="Home theater">
+                        <ul>
+                                <li>Organizing cables, programming multiple custom remote controls</li>
+                                <li>Installing equipment</li>
+                        </ul>
+                </div>
+
+                <div class="card">
+                        <h3>Technician For Home Security</h3>
+                        <img src="camera-video-cctv.png" alt="Security system">
+                        <ul>
+                                <li>Fire control solutions</li>
+                                <li>Security Alarms</li>
+                                <li>CCTV Solutions</li>
+                        </ul>
+                </div>
+
+                <div class="card">
+                        <h3>Professional Worker Team</h3>
+                        <img src="electrician-with-toolbox-cable.png" alt="Professional team">
+                        <ul>
+                                <li>Highly trained technicians</li>
+                                <li>Skilled workers to diagnose, maintain, and repair items related to their field</li>
+                        </ul>
+                </div>
+
+                <div class="card">
+                        <h3>Customer Services 24/7</h3>
+                        <img src="customer-support.png" alt="Customer service">
+                        <ul>
+                                <li>Excellent communication and presentation skills</li>
+                                <li>14 days free consultation after installation</li>
+                        </ul>
+                </div>
+        </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+    <div class="container cta-content">
+        <div class="cta-text">
+            <small>READY TO GET STARTED?</small>
+            <h2>Request expert support now</h2>
+            <p>Call us today for fast installation, maintenance, and system setup. Our technicians are available 24/7 to help secure your home or business with professional service.</p>
+            <a href="tel:9295298734" class="cta">Call Us Now</a>
+        </div>
+        <div class="cta-image">
+            <img src="female-customer-service-agent.png" alt="Support team" />
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-col logo-col">
+            <div class="logo">
+                <span class="logo-d">Naz</span>
+                <h3>Express LLC</h3>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+                <li><i class="fas fa-map-marker-alt"></i> 8231 Country Pointe CIR, Queens Village, NY ,11472, USA</li>
+                <li><i class="fas fa-phone"></i> 9295298734</li>
+                <li><i class="fas fa-envelope"></i> contact@nazexpressllc.info</li>
+            </ul>
+
+            <div class="payments">
+                <img src="https://img.icons8.com/color/48/visa.png" alt="Visa"/>
+                <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard"/>
+                <img src="https://img.icons8.com/color/48/discover.png" alt="Discover"/>
+                <img src="https://img.icons8.com/color/48/amex.png" alt="Amex"/>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>More Info</h4>
+            <ul class="links">
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="refund-policy.html">Refund Policy</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="left">© 2026 Naz Express LLC | <a href="privacy-policy.html">Privacy Policy</a></div>
+        <div class="right">Powered by Naz Express LLC | <a href="refund-policy.html">Refund-Policy</a> | <a href="https://zulqarnainabbass.com">ZA Digital Agency</a></div>
+    </div>
+</footer>
+
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const menuClose = document.querySelector('.menu-close');
+  const navMenu = document.querySelector('.nav-menu');
+
+  menuToggle?.addEventListener('click', () => {
+    navMenu?.classList.add('open');
+    document.body.classList.add('menu-open');
+  });
+
+  menuClose?.addEventListener('click', () => {
+    navMenu?.classList.remove('open');
+    document.body.classList.remove('menu-open');
+  });
+
+  navMenu?.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navMenu.classList.remove('open');
+      document.body.classList.remove('menu-open');
+    });
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!navMenu.contains(e.target) && !menuToggle.contains(e.target) && navMenu.classList.contains('open')) {
+      navMenu.classList.remove('open');
+      document.body.classList.remove('menu-open');
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Naz Express LLC</title>
+    <link rel="stylesheet" href="style.css" />
+    
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="nazexpressllc-logo.png" type="image/png">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+ .contact-section {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 100vh;
+}
+
+/* LEFT SIDE */
+.contact-left {
+    flex: 1;
+    padding: 60px 40px;
+    background: #ffffff;
+}
+
+.contact-left h5 {
+    color: #000000;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.contact-left h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    background: #000000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.contact-text h4 {
+    margin: 0 0 5px;
+}
+
+.contact-text p {
+    margin: 0;
+    color: #000000;
+}
+
+/* RIGHT SIDE */
+.contact-right {
+    flex: 1;
+    padding: 60px 40px;
+    background: #ffffff;
+}
+
+.contact-right h5 {
+    color: #000000;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.contact-right h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form textarea {
+    resize: none;
+    height: 120px;
+}
+
+button {
+    background: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #333333;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .contact-left, .contact-right {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        flex-direction: column;
+    }
+}
+
+h2,h4{
+    color:#000000;
+}
+
+</style>
+</head>
+<body>
+    
+    <!-- HEADER -->
+<header class="header">
+    <div class="container nav">
+        <div class="logo">
+            <span style="font-weight: 900;">Naz Express LLC</span>
+        </div>
+
+        <button class="menu-toggle" aria-label="Open menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav-menu" aria-label="Primary navigation">
+            <button class="menu-close" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Home</a>
+            <a href="services.html">Service</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="tel:9295298734" class="phone-btn">9295298734</a>
+    </div>
+</header>
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Contact Naz Express LLC</h1>
+           
+        </div>
+
+      
+    </div>
+    <div class="shape"></div>
+</section>
+
+
+
+
+<section class="contact-section">
+
+    <!-- LEFT -->
+    <div class="contact-left">
+        <h5>GET IN TOUCH</h5>
+        <h2>Contact Details</h2>
+
+        <div class="contact-item">
+            <div class="icon">📍</div>
+            <div class="contact-text">
+                <h4>Address</h4>
+                <p> 8231 Country Pointe CIR, Queens Village, NY ,11472, USA</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="icon">📞</div>
+            <div class="contact-text">
+                <h4>Phone Numbers</h4>
+                <p>9295298734</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="icon">✉️</div>
+            <div class="contact-text">
+                <h4>Email</h4>
+                <p>contact@nazexpressllc.info</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="contact-right">
+        <h5>FREE ESTIMATION</h5>
+        <h2>Request A Quote</h2>
+
+        <form>
+            <input type="text" placeholder="NAME" required>
+            <input type="email" placeholder="EMAIL" required>
+            <textarea placeholder="COMMENT"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</section>
+   
+
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-col logo-col">
+            <div class="logo">
+                <span class="logo-d">NAZ</span>
+                <h3>Express LLC</h3>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+                <li><i class="fas fa-map-marker-alt"></i> 8231 Country Pointe CIR, Queens Village, NY ,11472, USA</li>
+                <li><i class="fas fa-phone"></i> 9295298734</li>
+                <li><i class="fas fa-envelope"></i> contact@nazexpressllc.info</li>
+            </ul>
+
+            <div class="payments">
+                <img src="https://img.icons8.com/color/48/visa.png" alt="Visa"/>
+                <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard"/>
+                <img src="https://img.icons8.com/color/48/discover.png" alt="Discover"/>
+                <img src="https://img.icons8.com/color/48/amex.png" alt="Amex"/>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>More Info</h4>
+            <ul class="links">
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="refund-policy.html">Refund Policy</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="footer-bottom">
+        <div class="left">© 2026 Naz Express LLC | <a href="privacy-policy.html">Privacy Policy</a></div>
+        <div class="right">Powered by Naz Express LLC | <a href="refund-policy.html">Refund-Policy</a> | <a href="https://zulqarnainabbass.com">ZA Digital Agency</a></div>
+    </div>
+</footer>
+
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const menuClose = document.querySelector('.menu-close');
+  const navMenu = document.querySelector('.nav-menu');
+
+  menuToggle?.addEventListener('click', () => {
+    navMenu?.classList.add('open');
+    document.body.classList.add('menu-open');
+  });
+
+  menuClose?.addEventListener('click', () => {
+    navMenu?.classList.remove('open');
+    document.body.classList.remove('menu-open');
+  });
+
+  navMenu?.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navMenu.classList.remove('open');
+      document.body.classList.remove('menu-open');
+    });
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!navMenu.contains(e.target) && !menuToggle.contains(e.target) && navMenu.classList.contains('open')) {
+      navMenu.classList.remove('open');
+      document.body.classList.remove('menu-open');
+    }
+  });
+</script>
+</body>
+</html>
